@@ -1,0 +1,15 @@
+{
+  "name": "shopfloor-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Planner screens for Shopfloor: plant Gantt, breakdown replay and batch trace",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "check": "tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
