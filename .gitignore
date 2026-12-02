@@ -1,0 +1,9 @@
+build/
+target/
+data/
+web/dist/
+web/node_modules/
+web/package-lock.json
+*.class
+.DS_Store
+.idea/

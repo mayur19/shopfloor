@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs the CLI from a `make build` tree. HEAP defaults to 8g.
+here=$(cd "$(dirname "$0")/.." && pwd)
+exec java -Xmx"${HEAP:-8g}" -cp "$here/build/classes" shopfloor.cli.Main "$@"
