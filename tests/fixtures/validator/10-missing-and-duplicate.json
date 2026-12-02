@@ -1,0 +1,176 @@
+{
+ "name": "10-missing-and-duplicate",
+ "note": "Op 3 is missing and op 1 is listed twice.",
+ "horizon": 1440,
+ "calendarEnd": 2880,
+ "calendars": [
+  [
+   [
+    0,
+    480
+   ],
+   [
+    540,
+    1020
+   ]
+  ]
+ ],
+ "types": [
+  {
+   "families": 2,
+   "nonInterruptible": false,
+   "setup": [
+    [
+     5,
+     30
+    ],
+    [
+     45,
+     0
+    ]
+   ]
+  },
+  {
+   "families": 1,
+   "nonInterruptible": true,
+   "setup": [
+    [
+     10
+    ]
+   ]
+  }
+ ],
+ "machines": [
+  {
+   "type": 0,
+   "speed": 1000,
+   "calendar": 0,
+   "initialFamily": 0,
+   "downtime": []
+  },
+  {
+   "type": 0,
+   "speed": 1250,
+   "calendar": 0,
+   "initialFamily": 1,
+   "downtime": []
+  },
+  {
+   "type": 1,
+   "speed": 800,
+   "calendar": 0,
+   "initialFamily": 0,
+   "downtime": []
+  }
+ ],
+ "materials": 1,
+ "arrivals": [
+  [
+   0,
+   0,
+   100
+  ],
+  [
+   0,
+   600,
+   100
+  ]
+ ],
+ "orders": [
+  {
+   "qty": 10,
+   "release": 0,
+   "due": 400,
+   "priority": 2,
+   "ops": [
+    {
+     "type": 0,
+     "family": 1,
+     "unitDeci": 30,
+     "lag": 15,
+     "ni": false,
+     "eligible": [],
+     "material": 0,
+     "perUnit": 5
+    },
+    {
+     "type": 1,
+     "family": 0,
+     "unitDeci": 60,
+     "lag": 0,
+     "ni": true,
+     "eligible": [],
+     "material": -1,
+     "perUnit": 0
+    }
+   ]
+  },
+  {
+   "qty": 4,
+   "release": 100,
+   "due": 300,
+   "priority": 1,
+   "ops": [
+    {
+     "type": 0,
+     "family": 0,
+     "unitDeci": 25,
+     "lag": 0,
+     "ni": false,
+     "eligible": [],
+     "material": 0,
+     "perUnit": 10
+    },
+    {
+     "type": 0,
+     "family": 1,
+     "unitDeci": 50,
+     "lag": 0,
+     "ni": false,
+     "eligible": [
+      1
+     ],
+     "material": -1,
+     "perUnit": 0
+    }
+   ]
+  }
+ ],
+ "schedule": [
+  [
+   0,
+   0,
+   0,
+   30,
+   60
+  ],
+  [
+   1,
+   2,
+   65,
+   75,
+   150
+  ],
+  [
+   1,
+   2,
+   65,
+   75,
+   150
+  ],
+  [
+   2,
+   0,
+   60,
+   105,
+   115
+  ]
+ ],
+ "expect": {
+  "valid": false,
+  "counts": {
+   "MISSING": 1,
+   "DUPLICATE": 1
+  }
+ }
+}
